@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "IsArraySorted",
+      "request": "launch",
+      "mainClass": "IsArraySorted",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "Factor",
       "request": "launch",
       "mainClass": "Factor",
