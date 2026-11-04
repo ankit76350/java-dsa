@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "linearsearch.Main",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "ReverseArray",
       "request": "launch",
       "mainClass": "arrayandarraylist.ReverseArray",
