@@ -3,6 +3,34 @@
   "configurations": [
     {
       "type": "java",
+      "name": "ReverseArray",
+      "request": "launch",
+      "mainClass": "arrayandarraylist.ReverseArray",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
+      "name": "Max",
+      "request": "launch",
+      "mainClass": "arrayandarraylist.Max",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
+      "name": "Swap",
+      "request": "launch",
+      "mainClass": "arrayandarraylist.Swap",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
+      "name": "ArrayAndArrayList",
+      "request": "launch",
+      "mainClass": "arrayandarraylist.ArrayAndArrayList",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "IsArraySorted",
       "request": "launch",
       "mainClass": "IsArraySorted",
