@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "SearchInString",
+      "request": "launch",
+      "mainClass": "linearsearch.SearchInString",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "Main",
       "request": "launch",
       "mainClass": "linearsearch.Main",
