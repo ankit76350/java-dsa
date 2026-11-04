@@ -3,6 +3,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "FindMin",
+      "request": "launch",
+      "mainClass": "linearsearch.FindMin",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
+      "name": "SearchInRange",
+      "request": "launch",
+      "mainClass": "linearsearch.SearchInRange",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "SearchInString",
       "request": "launch",
       "mainClass": "linearsearch.SearchInString",
