@@ -3,6 +3,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "OrderAgnosticBS",
+      "request": "launch",
+      "mainClass": "binarysearch.OrderAgnosticBS",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
+      "name": "BinarySearch",
+      "request": "launch",
+      "mainClass": "binarysearch.BinarySearch",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "SearchIn2DArray",
       "request": "launch",
       "mainClass": "linearsearch.SearchIn2DArray",
