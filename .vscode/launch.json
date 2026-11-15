@@ -3,6 +3,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Floor",
+      "request": "launch",
+      "mainClass": "binarysearchinterviewquestions.Floor",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
+      "name": "Ceiling",
+      "request": "launch",
+      "mainClass": "binarysearchinterviewquestions.Ceiling",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "OrderAgnosticBS",
       "request": "launch",
       "mainClass": "binarysearch.OrderAgnosticBS",
