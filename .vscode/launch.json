@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "InfiniteSearching",
+      "request": "launch",
+      "mainClass": "binarysearchinterviewquestions.InfiniteSearching",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "Floor",
       "request": "launch",
       "mainClass": "binarysearchinterviewquestions.Floor",
