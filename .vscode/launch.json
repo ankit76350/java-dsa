@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "RowColMatrix",
+      "request": "launch",
+      "mainClass": "RowColMatrix",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "InfiniteSearching",
       "request": "launch",
       "mainClass": "binarysearchinterviewquestions.InfiniteSearching",
