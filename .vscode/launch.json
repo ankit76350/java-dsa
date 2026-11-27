@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "BinerySearching",
+      "request": "launch",
+      "mainClass": "BinerySearching",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "RowColMatrix",
       "request": "launch",
       "mainClass": "RowColMatrix",
