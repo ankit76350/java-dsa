@@ -2,7 +2,7 @@ package sorting;
 
 import java.util.Arrays;
 
-class BubbleSort {
+class Sorting {
 
     public static void main(String[] args) {
 
