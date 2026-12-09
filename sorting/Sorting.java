@@ -7,10 +7,29 @@ class Sorting {
     public static void main(String[] args) {
 
         // int[] arr = {-2,45,67,8,23,45,12};
-        int[] arr = { 1, 2, 3, -9, 4, 58, 89 };
+        // int[] arr = { 1, 2, 3, -9, 4, 58, 89 };
+        int[] arr = { 3, 5, 1, 2, 4 };
         insertion(arr);
         System.out.println(Arrays.toString(arr));
 
+    }
+
+    static int[] cyclicSort(int[] arr) {
+        int currentIndex = 0;
+        while (currentIndex < arr.length) {
+            int correctIndex = arr[currentIndex] - 1;
+
+            if (arr[currentIndex] != correctIndex) {
+                int temp = arr[currentIndex];
+                arr[currentIndex] = arr[correctIndex];
+                arr[correctIndex] = temp;
+            }else{
+                currentIndex++;
+            }
+
+        }
+
+        return arr;
     }
 
     static int[] insertion(int[] arr) {
