@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Sorting",
+      "request": "launch",
+      "mainClass": "sorting.Sorting",
+      "projectName": "dsa_44e781e3"
+    },
+    {
+      "type": "java",
       "name": "BubbleSort",
       "request": "launch",
       "mainClass": "sorting.BubbleSort",

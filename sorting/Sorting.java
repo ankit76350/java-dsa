@@ -7,10 +7,26 @@ class Sorting {
     public static void main(String[] args) {
 
         // int[] arr = {-2,45,67,8,23,45,12};
-        int[] arr = { 1, 2, 3,-9, 4, 58, 89 };
-        selectionSort(arr);
+        int[] arr = { 1, 2, 3, -9, 4, 58, 89 };
+        insertion(arr);
         System.out.println(Arrays.toString(arr));
 
+    }
+
+    static int[] insertion(int[] arr) {
+        for (int i = 0; i <= arr.length - 2; i++) {
+            for (int j = i + 1; j >= 1; j--) {
+                if (arr[j] < arr[j - 1]) {
+                    int temp = arr[j - 1];
+                    arr[j - 1] = arr[j];
+                    arr[j] = temp;
+                } else {
+                    break;
+                }
+            }
+
+        }
+        return arr;
     }
 
     static int[] selectionSort(int[] arr) {
